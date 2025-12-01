@@ -1,0 +1,198 @@
+
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background: rgb(209, 218, 208);
+} 
+
+
+
+header {
+    background: rgb(56, 104, 106);
+    color: rgb(209, 218, 208);
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: rgb(24, 119, 149);
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(209, 218, 208);
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: linear-gradient(to bottom, #3c8080, #2b5656);
+    border-color: #6bc7c7;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 120, 120, 0.8);
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgb(56, 104, 106);
+    color: rgb(209, 218, 208);
+    margin-top: 40px;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+}
+
+table {
+  margin: 0 auto;
+}
+
+
+/* 💪🌊 Rugged Blue-Green / Neutral 2000s Theme */
+
+/*
+ body {
+    background: #0f1a1e; /* dark blue-gray 
+    font-family: "Trebuchet MS", "Arial Black", sans-serif;
+    color: #e0e7e9;  /* soft cool neutral text 
+    margin: 0;
+    padding: 0;
+}
+
+/* Header – steel + ocean gradient 
+header {
+    background: linear-gradient(to bottom, #1d3b45, #0f1a1e);
+    color: #e0e7e9;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid #4ea3a3; /* teal accent stripe 
+    text-shadow: 2px 2px 3px #000000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Navigation bar – muted metal 
+nav {
+    background: #1a2529; 
+    padding: 12px;
+    text-align: center;
+    border-bottom: 3px solid #2f4f57;
+}
+
+nav a {
+    color: #b8d8d8;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 8px 16px;
+    background: linear-gradient(to bottom, #2f4f57, #1a2529);
+    border: 2px solid #4b676d;
+    border-radius: 4px;
+    display: inline-block;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.7);
+    transition: 0.25s;
+}
+
+/* Hover – soft teal glow 
+nav a:hover {
+    background: linear-gradient(to bottom, #3c8080, #2b5656);
+    border-color: #6bc7c7;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 120, 120, 0.8);
+}
+
+/* Main content – cool dark panel 
+main {
+    background: #162226;
+    width: 85%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 6px;
+    border: 3px solid #31484d;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.8);
+}
+
+/* Section titles 
+h2 {
+    color: #7fc6c6; /* light teal title 
+    text-transform: uppercase;
+    border-bottom: 2px solid #2f4f57;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* Paragraphs & bullet lists 
+p, li {
+    color: #c9d6d8;
+    line-height: 1.6;
+}
+
+ul {
+    text-align: left;
+}
+
+/* ===== TABLE ===== 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1f2e32;
+    border: 2px solid #39565c;
+    margin-top: 15px;
+}
+
+th {
+    background: linear-gradient(to bottom, #2f4f57, #1a2529);
+    color: #9ed3d3;
+    font-weight: bold;
+    padding: 10px;
+    border: 2px solid #4b676d;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #31494d;
+    color: #dce7e8;
+}
+
+tr:nth-child(even) {
+    background: #1a2529;
+}
+
+tr:hover {
+    background: #213036;
+}
+
+/* ===== FOOTER ===== 
+
+footer {
+    background: #0f1a1e;
+    color: #a7c1c3;
+    padding: 20px;
+    text-align: center;
+    border-top: 3px solid #4ea3a3;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+*/
